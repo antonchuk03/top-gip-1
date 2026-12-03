@@ -42,8 +42,8 @@
   background: linear-gradient(
     to bottom,
     rgba(0, 0, 0, 0.3),
-    rgba(0, 0, 0, 0.7)
-  ); /* Затемнення */
+    rgba(0, 0, 0, 0.3)
+  );
   pointer-events: none; /* Let clicks pass through to the image */
 }
 
@@ -53,11 +53,11 @@
   z-index: 1;
 }
 
-.hero-bottom-left .back-link {
+.back-link {
   margin-bottom: 20px;
 }
 
-.hero-bottom-left .back-link a {
+.back-link a {
   color: rgba(255, 255, 255, 0.8);
   text-decoration: none;
   font-size: 1rem;
@@ -67,14 +67,22 @@
   transition: color 0.3s ease;
 }
 
-.hero-bottom-left .back-link a:hover {
+.back-link a:hover {
   color: #f2b950;
 }
 
-.hero-bottom-left .back-link .arrow-back {
+.back-link .arrow-back {
   width: 24px;
   height: 24px;
   transform: rotate(180deg);
+}
+
+.back-link-fixed {
+  position: fixed;
+  top: 112px;
+  left: clamp(20px, 4vw, 60px);
+  z-index: 10000;
+  margin: 0;
 }
 
 .hero-title {
@@ -258,7 +266,7 @@
 /* Lightbox */
 .lightbox {
   display: none; /* JS змінить на flex */
-  position: fixed; 
+  position: fixed;
   z-index: 9999;
   left: 0;
   top: 0;

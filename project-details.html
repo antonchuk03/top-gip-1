@@ -78,6 +78,25 @@
         offset: 200, // відстань, коли тригериться анімація
       });
     </script>
+
+    <!-- ...existing code... -->
     <script src="./js/project-details.js"></script>
+    <script>
+      const moveBackButton = () => {
+        const backLink = document.querySelector(".hero-bottom-left .back-link");
+
+        if (backLink && backLink.parentElement !== document.body) {
+          backLink.classList.add("back-link-fixed");
+          document.body.appendChild(backLink);
+        }
+      };
+
+      moveBackButton();
+
+      new MutationObserver(moveBackButton).observe(
+        document.getElementById("project-content"),
+        { childList: true, subtree: true },
+      );
+    </script>
   </body>
 </html>

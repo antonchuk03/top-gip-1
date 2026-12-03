@@ -94,7 +94,7 @@ document.addEventListener("DOMContentLoaded", () => {
           : "";
 
       projectCard.innerHTML = `
-                <img src="${project.image}" alt="${project.title}" loading="lazy" decoding="async">
+                <img src="${project.image}" alt="${project.title}" decoding="async">
                 <div class="project-card-overlay">
                     <div class="project-category">${displayCategoryName}</div>
                     <div class="project-title">${project.title}</div>
